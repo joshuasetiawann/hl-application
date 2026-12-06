@@ -4,6 +4,14 @@ Internal single-user web app for **HL** to manage Pelanggan (Customers), Produk 
 Bon/Transaksi (Transactions), Piutang (Receivables), Bonus, Pelunasan (Settlements), and
 reports with PDF export.
 
+![HL Sales dashboard showing receivables, paid sales, and recent transactions](screenshots/premium-ui/03-dashboard-desktop.png)
+
+*Existing repository screenshot of the dashboard.*
+
+[Setup](#setup) · [Operator guide](ops/README_RUN.md) · [Configuration](#environment-variables-env) · [Deployment](VERCEL_DEPLOY.md)
+
+## Business rules
+
 - **Currency:** IDR / Rupiah only. **No tax/PPN anywhere.** Accounting is **cash basis**.
 - Omzet, Laba HL, and bonus eligibility are recognized **only when status = Lunas**.
 - New transactions default to **Piutang**. **Ongkir** is pass-through (billed, excluded from omzet/profit).
@@ -21,9 +29,11 @@ reports with PDF export.
 
 ## Setup
 
+Use **Node.js 22** (the manifest allows `>=18.18.0 <23`), npm, and PostgreSQL.
+
 ```bash
 # 1. Install dependencies
-npm install
+npm ci
 
 # 2. Configure environment
 cp .env.example .env
