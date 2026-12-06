@@ -1,4 +1,17 @@
-# HL Sales & Receivables Management App
+<div align="center">
+
+# 📊 HL Sales & Receivables Management App
+
+**Sales, receivables, settlements, and reports in one workspace.**
+
+![Next.js 14](https://img.shields.io/badge/Next.js-14-111827?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript&logoColor=white)
+![Prisma ORM](https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+</div>
+
+---
 
 Internal single-user web app for **HL** to manage Pelanggan (Customers), Produk (Products),
 Bon/Transaksi (Transactions), Piutang (Receivables), Bonus, Pelunasan (Settlements), and
